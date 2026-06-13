@@ -1,0 +1,10 @@
+body { font-family: 'Outfit', sans-serif; background-color: #ffffff; color: #2a2a2a; }
+.bg-cream { background-color: #f7f6ee; }
+.bg-agri-dark { background-color: #1b3322; }
+.bg-agri-accent { background-color: #bad15a; }
+.text-agri-accent { color: #bad15a; }
+.text-agri-dark { color: #1b3322; }
+.border-cream { border-color: #e2e1d7; }
+/* Hide scrollbars for sliders */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
